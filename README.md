@@ -100,3 +100,11 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 | 4. Case study 2 | [`ngay-22/4-case-2.md`](ngay-22/4-case-2.md) |
 | 5. Case study 3 (nếu có) | [`ngay-22/5-case-3.md`](ngay-22/5-case-3.md) |
 | 6. Bảng tổng hợp ngắn của cả bàn | [`ngay-22/6-bang-tong-hop-ban.md`](ngay-22/6-bang-tong-hop-ban.md) |
+
+### Danh sách nguồn của các case
+
+| Case | Nguồn |
+|---|---|
+| 1. Ofqual A-level 2020 | [1] "A levels 2020: 39% of teachers' grades moderated down" · Tes · 13/08/2020 · https://www.tes.com/news/levels-2020-39-teachers-grades-moderated-down <br> [2] "GCSE and A level students to receive centre assessment grades" · GOV.UK, Department for Education · 17/08/2020 · https://www.gov.uk/government/news/gcse-and-a-level-students-to-receive-centre-assessment-grades |
+| 2. GPT detector (Stanford) | [1] Liang W. và cộng sự · "GPT detectors are biased against non-native English writers" · *Patterns* 4(7), 100779 · 10/07/2023 · https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/ |
+| 3. Turnitin AI detection | [1] "Turnitin admits there are some cases of higher false positives in AI writing detection tool" · Higher Ed Dive · 07/06/2023 · https://highereddive.com/news/turnitin-false-positives-AI-detector/652356 |
