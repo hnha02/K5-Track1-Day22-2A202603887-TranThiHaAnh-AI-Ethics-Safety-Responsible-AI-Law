@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Công cụ phát hiện văn bản AI (GPT detector) thiên lệch với người viết tiếng Anh không phải tiếng mẹ đẻ (Stanford, 2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Nhóm nghiên cứu Đại học Stanford (Liang, Yuksekgonul, Mao, Wu, Zou) · đánh giá 7 công cụ phát hiện văn bản do GPT viết (GPT detector) được dùng rộng rãi [1] |
+| 2. Thời gian, địa điểm / bối cảnh | Công bố tháng 7/2023 trên tạp chí *Patterns* [1] · bối cảnh: sau khi ChatGPT ra đời, các công cụ phát hiện văn bản AI được đưa vào trường học và đại học để kiểm tra bài nộp của học sinh, sinh viên |
+| 3. AI được dùng để làm gì | Phân loại một bài viết là do người viết hay do AI tạo ra. Theo nghiên cứu, phần lớn công cụ dựa vào độ "perplexity" (mức khó đoán) của văn bản: "Most GPT detectors use text perplexity to detect AI-generated text" [1] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Nguy cơ được nghiên cứu phân tích, chưa phải một sự cố cụ thể.** Khi thử trên bài luận do người thật viết, các công cụ gắn nhãn "do AI viết" cho phần lớn bài luận TOEFL của người không nói tiếng Anh bản ngữ, trong khi phân loại đúng gần như toàn bộ bài luận của học sinh lớp 8 ở Mỹ [1]. Tác giả cảnh báo sinh viên không phải người bản ngữ "bear more risks of false accusations of cheating" [1] và khuyến nghị "strongly caution against the use of GPT detectors in evaluative or educational settings" [1] |
+| 5. Số liệu có nguồn | **7** công cụ được thử trên **91** bài luận TOEFL (người viết không phải người bản ngữ) và **88** bài luận của học sinh lớp 8 ở Mỹ [1] <br> Tỷ lệ nhận nhầm (false positive) trung bình trên bài TOEFL: **61,3%** [1] <br> **19,8%** bài TOEFL bị **cả 7** công cụ gắn nhãn là do AI viết [1] <br> **97,8%** bài TOEFL bị **ít nhất 1** công cụ gắn nhãn là do AI viết [1] <br> Sau khi dùng ChatGPT viết lại cho từ vựng phong phú hơn, tỷ lệ nhận nhầm trên bài TOEFL giảm từ **61,3%** xuống **11,6%** [1] |
+| 6. Nguồn | [1] Liang W., Yuksekgonul M., Mao Y., Wu E., Zou J. · "GPT detectors are biased against non-native English writers" · *Patterns* (Cell Press), tập 4, số 7, 100779 · 10/07/2023 · https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/ (DOI: 10.1016/j.patter.2023.100779) |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** trong thí nghiệm của nhóm tác giả, 7 GPT detector nhận nhầm trung bình 61,3% bài luận TOEFL do người thật viết là do AI viết, và gần như không nhận nhầm bài của học sinh Mỹ bản ngữ [1]. Các bài bị nhận nhầm có perplexity thấp hơn rõ rệt [1]. <br> **Nhận định của tôi:** nếu giáo viên dùng một điểm số "AI %" làm bằng chứng gian lận, sinh viên quốc tế và người học tiếng Anh, kể cả sinh viên Việt Nam viết bài bằng tiếng Anh, sẽ bị nghi oan nhiều hơn người bản ngữ chỉ vì cách viết đơn giản. Đây là suy luận áp dụng kết quả thí nghiệm vào thực tế, nghiên cứu không đo trên lớp học thật. Việc chỉ cần nhờ ChatGPT "viết hay hơn" là qua được công cụ (61,3% xuống 11,6%) cũng cho thấy công cụ dễ phạt nhầm người viết thật thà và dễ bị người gian lận lách. <br> **Chưa có bằng chứng:** (a) số sinh viên thật đã bị kỷ luật vì kết quả của các công cụ này; (b) nghiên cứu chỉ dùng mẫu nhỏ (91 bài TOEFL lấy từ một diễn đàn Trung Quốc), chưa chắc đúng với mọi nhóm người viết; (c) các công cụ có thể đã được cập nhật sau năm 2023; (d) bài nghiên cứu không nêu cách mỗi trường học cụ thể dùng kết quả của công cụ. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khi giảng viên chạy bài luận của sinh viên qua GPT detector và công cụ trả về nhãn "AI-generated", rồi kết quả này được dùng **trước khi** sinh viên được giải trình, để quyết định nghi ngờ gian lận, trừ điểm hoặc chuyển lên hội đồng kỷ luật |
+| 2. Stakeholder bị ảnh hưởng | Sinh viên, học sinh không phải người bản ngữ tiếng Anh (người bị chấm, không phải người dùng công cụ); sinh viên bản ngữ có cách viết đơn giản; giảng viên (người dùng công cụ); nhà trường, hội đồng kỷ luật học thuật; nhà cung cấp GPT detector |
+| 3. Failure mode | **Thiên lệch (bias / fairness):** công cụ nhận nhầm trung bình 61,3% bài của người không nói tiếng Anh bản ngữ, trong khi bài của học sinh bản ngữ được phân loại gần như đúng hết [1]. <br> **Tin AI quá mức (over reliance):** tác giả cảnh báo rủi ro "false accusations of cheating" khi dùng công cụ trong môi trường đánh giá [1]; đây là nguy cơ khi người chấm coi nhãn của công cụ là kết luận |
+| 4. Layer bắt đầu lỗi | **Model:** có căn cứ một phần. Nghiên cứu cho thấy công cụ dựa vào perplexity, và bài của người không bản ngữ có perplexity thấp hơn nên bị nhận nhầm [1]: lỗi nằm ở chính cách mô hình phân loại. **Giao diện (UX):** giả thuyết, chưa đủ dữ liệu. Nếu công cụ chỉ hiện một nhãn hoặc một tỷ lệ "AI %" mà không báo độ không chắc chắn, người chấm dễ tin quá mức. Nghiên cứu không phân tích giao diện của từng công cụ |
+| 5. Harm xảy ra là gì? | **Sinh viên không bản ngữ:** bị gắn nhãn sai là dùng AI (**đã xảy ra trong thí nghiệm** [1]); bị cáo buộc gian lận, ảnh hưởng tới "academic career and psychological well-being" [1] (**nguy cơ**: nghiên cứu không ghi nhận trường hợp kỷ luật thật). <br> **Sinh viên bản ngữ viết đơn giản:** cũng có thể bị nhận nhầm, vì khi đơn giản hóa bài của học sinh Mỹ thì tỷ lệ nhận nhầm tăng mạnh [1] (**nguy cơ**). <br> **Giảng viên:** đưa ra quyết định sai dựa trên công cụ (**nguy cơ**). <br> **Nhà trường:** rủi ro bị khiếu nại vì phân biệt đối xử với sinh viên quốc tế (**nguy cơ**: suy luận của tôi, nguồn không đề cập) |
+| 6. Harm lens | Dignity loss (bị nghi gian lận oan) · Opportunity loss (bị trừ điểm, kỷ luật, ảnh hưởng sự nghiệp học tập) · Thiên lệch, phân biệt đối xử theo ngôn ngữ |
+| 7. Severity | **Cao:** nguồn [1] mô tả cáo buộc gian lận sai "can be detrimental to a student's academic career and psychological well-being" và tác giả "strongly caution against the use of GPT detectors in evaluative or educational settings" |
+| 8. Scale | Chưa đủ dữ liệu để đánh giá |
+| 9. Probability | Trong thí nghiệm: một bài luận TOEFL do người thật viết có tỷ lệ nhận nhầm trung bình **61,3%** trên mỗi công cụ, và **97,8%** bài bị ít nhất một công cụ gắn nhãn AI [1]. Đây là xác suất trong mẫu thí nghiệm, không phải tỷ lệ đo trên lớp học thật |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity dẫn trực tiếp từ câu của nguồn [1] về tác hại với "academic career and psychological well-being". Probability dùng tỷ lệ 61,3% và 97,8% trong thí nghiệm [1]. Scale chưa đánh giá được vì nghiên cứu không cho biết bao nhiêu trường hay bao nhiêu sinh viên thật đang bị kiểm tra bằng các công cụ này. Frequency chưa đánh giá được vì đây là một thí nghiệm, không có dữ liệu về số vụ cáo buộc sai xảy ra trong một khoảng thời gian |

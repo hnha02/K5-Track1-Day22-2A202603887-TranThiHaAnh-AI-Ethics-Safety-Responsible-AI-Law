@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Thuật toán điều chỉnh điểm A-level của Ofqual (Anh, 2020)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Ofqual (cơ quan quản lý kỳ thi của Anh) và Bộ Giáo dục Anh · mô hình thống kê "standardisation" (báo chí và chính phủ gọi là "the algorithm") dùng để điều chỉnh điểm A-level do giáo viên đề xuất |
+| 2. Thời gian, địa điểm / bối cảnh | Tháng 4 đến tháng 8/2020 · nước Anh (England) · kỳ thi A-level bị hủy vì COVID-19. Ngày 3/4/2020, Ofqual công bố cách tính: giáo viên nộp điểm dự kiến và thứ hạng của học sinh, sau đó điểm được "chuẩn hóa thống kê" [2]. Điểm được công bố ngày 13/8/2020 [1]; chính phủ đảo ngược quyết định ngày 17/8/2020 [2] |
+| 3. AI được dùng để làm gì | Điều chỉnh điểm dự kiến của giáo viên (centre assessment grades) thành điểm chính thức (calculated grades) bằng mô hình thống kê, để kết quả năm 2020 không cao bất thường so với các năm trước [1][2]. Thuật toán **quyết định** điểm cuối cùng, không chỉ gợi ý |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra.** Gần 2 trên 5 điểm do giáo viên đề xuất bị hạ khi chuẩn hóa [1]. Chính phủ thừa nhận hệ thống đã gây ra "too many inconsistent and unfair outcomes" và rằng "the algorithm has revealed a number of anomalies that had not been anticipated by Ofqual" [2]. Ngày 17/8/2020, chính phủ và Ofqual quyết định quay về dùng điểm giáo viên đề xuất; nếu điểm thuật toán cao hơn thì giữ điểm thuật toán [2] |
+| 5. Số liệu có nguồn | **39,1%** tổng số điểm do giáo viên đề xuất bị hạ trong quá trình chuẩn hóa, A-level ở Anh, 2020 [1] <br> **41,3%** số điểm bị thay đổi (lên hoặc xuống) [1] <br> Chỉ **2,26%** số điểm được nâng lên [1] <br> **3,5%** số điểm bị hạ từ 2 bậc trở lên [1] <br> Tỷ lệ điểm A* và A: **37,7%** theo đề xuất của giáo viên so với **27,6%** sau chuẩn hóa [1] |
+| 6. Nguồn | [1] "A levels 2020: 39% of teachers' grades moderated down" · Tes (Amy Gibbons) · 13/08/2020 · https://www.tes.com/news/levels-2020-39-teachers-grades-moderated-down <br> [2] "GCSE and A level students to receive centre assessment grades" · GOV.UK, Department for Education · 17/08/2020 (cập nhật 18/08/2020) · https://www.gov.uk/government/news/gcse-and-a-level-students-to-receive-centre-assessment-grades |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** điểm A-level 2020 được quyết định bằng một quy trình chuẩn hóa thống kê; 39,1% điểm giáo viên đề xuất bị hạ [1]; chính phủ thừa nhận thuật toán tạo ra kết quả "inconsistent and unfair" và đã đảo ngược quyết định sau 4 ngày [2]. <br> **Nhận định của tôi:** lỗi nằm ở chỗ một mô hình dựa trên thành tích quá khứ của *trường* được dùng để quyết định điểm của từng *cá nhân*. Một học sinh giỏi ở trường có lịch sử điểm thấp vì thế có thể bị kéo điểm xuống dù bản thân không làm gì sai. Đây là suy luận từ mô tả "statistical standardisation" và chưa được nguồn [1][2] mô tả chi tiết. Tôi cũng cho rằng việc chỉ phát hiện sai sót sau khi đã công bố điểm cho thấy thiếu bước kiểm tra kết quả theo nhóm trước khi công bố. <br> **Chưa có bằng chứng:** (a) hai nguồn trên không công bố công thức cụ thể của mô hình; (b) chưa có số liệu (từ nguồn đã dẫn) cho thấy học sinh ở trường công hoặc vùng khó khăn bị hạ điểm nhiều hơn, dù báo chí khác có nói vậy; (c) số học sinh cụ thể mất suất đại học vì điểm bị hạ; (d) đây là mô hình thống kê, nguồn không nói có dùng machine learning. Case vẫn được tính vì thuật toán trực tiếp tham gia quyết định điểm (theo phạm vi "case AI" của RUBRIC). |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khi thuật toán thay điểm giáo viên đề xuất bằng điểm "calculated grade" và điểm này được **công bố thẳng cho học sinh** ngày 13/8/2020 mà không có giáo viên hay hội đồng nào xem lại từng trường hợp bị hạ trước khi công bố. Cũng vào thời điểm này các trường đại học dùng điểm để xác nhận suất nhập học |
+| 2. Stakeholder bị ảnh hưởng | Học sinh thi A-level năm 2020 (người chịu kết quả, không trực tiếp dùng hệ thống); phụ huynh; giáo viên và nhà trường (điểm đề xuất bị gạt bỏ); các trường đại học (xét tuyển dựa trên điểm sai); Ofqual và Bộ Giáo dục (người vận hành hệ thống) |
+| 3. Failure mode | **Thiên lệch (bias / fairness):** chính phủ nói thuật toán tạo ra kết quả "inconsistent and unfair" [2]; điểm bị lệch có hệ thống theo một hướng, với 39,1% bị hạ và chỉ 2,26% được nâng [1]. <br> **Tin AI quá mức (over reliance):** điểm thuật toán được dùng làm kết quả chính thức cuối cùng, và các "anomalies" "had not been anticipated by Ofqual" [2], tức là không ai phát hiện trước khi công bố |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: **Model** (thiết kế mô hình), vì nguồn [2] mô tả đây là "statistical standardisation of centre assessment grades", tức là kết quả bị kéo về theo một chuẩn chung; thêm vào đó là **Safety system / quy trình**, vì không có bước con người xem xét các trường hợp bị hạ trước khi công bố (suy ra từ việc các lỗi "not anticipated" [2] và chính sách chỉ đảo ngược sau khi đã phát hành điểm). Nguồn không công bố kiến trúc chi tiết |
+| 5. Harm xảy ra là gì? | **Học sinh:** đã nhận điểm thấp hơn điểm giáo viên đề xuất, với 39,1% số điểm [1] (**đã xảy ra**); có thể mất suất đại học trong 4 ngày trước khi đảo ngược (**nguy cơ**: nguồn không xác nhận số người mất suất). <br> **Phụ huynh:** lo âu, phải tìm cách khiếu nại (**nguy cơ**: nguồn không mô tả). <br> **Giáo viên, nhà trường:** đánh giá chuyên môn bị thuật toán gạt bỏ (**đã xảy ra**), cho tới khi điểm giáo viên được khôi phục [2]. <br> **Đại học:** phải xét tuyển lại khi điểm thay đổi (**nguy cơ**: nguồn không mô tả). <br> **Ofqual, Bộ Giáo dục:** mất uy tín, phải đảo ngược chính sách (**đã xảy ra** [2]) |
+| 6. Harm lens | Opportunity loss (mất cơ hội học đại học) · Dignity loss (điểm không phản ánh năng lực cá nhân mà phản ánh lịch sử của trường) · Mất lòng tin vào thể chế |
+| 7. Severity | **Cao:** điểm A-level quyết định việc vào đại học; nguồn [2] mô tả kết quả là "inconsistent and unfair outcomes" và chính phủ phải đảo ngược toàn bộ, đồng thời 3,5% điểm bị hạ từ 2 bậc trở lên [1] |
+| 8. Scale | **39,1%** tổng số điểm A-level do giáo viên đề xuất ở Anh năm 2020 bị hạ [1]; phạm vi là toàn bộ nước Anh. Nguồn [1][2] không nêu số học sinh tuyệt đối |
+| 9. Probability | Một điểm A-level bất kỳ có tỷ lệ **39,1%** bị hạ khi qua thuật toán [1], so với 2,26% được nâng [1] |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity dựa vào câu "inconsistent and unfair outcomes" [2], việc chính phủ đảo ngược quyết định [2] và con số 3,5% bị hạ từ 2 bậc [1]. Scale và Probability dùng trực tiếp tỷ lệ 39,1% và 2,26% trong [1]; thiếu số học sinh tuyệt đối. Frequency chưa đánh giá được vì thuật toán chỉ được dùng một lần (đợt điểm 2020) rồi bị bỏ, nên không có dữ liệu tần suất qua nhiều kỳ |
